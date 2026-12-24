@@ -22,7 +22,7 @@ Puis ouvrir http://localhost:8000 dans le navigateur. Une connexion internet est
 ## Modifier
 
 - L'adresse e-mail est écrite à deux endroits dans `index.html` : la partie `id="contact"` et la ligne `const EMAIL`.
-- Le numéro WhatsApp est dans la ligne `const TEL`, et affiché en clair dans la partie `id="contact"`.
+- Le numéro WhatsApp est dans la ligne `const TEL` et dans les liens `wa.me`.
 - Les textes sont dans les balises `<section>` de `index.html`.
 
 - Pour afficher de vrais avis clients, remplir la liste `const AVIS` : ils apparaissent tout seuls.
