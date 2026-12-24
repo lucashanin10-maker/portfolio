@@ -24,6 +24,9 @@ Puis ouvrir http://localhost:8000 dans le navigateur. Une connexion internet est
 - L'adresse e-mail est écrite à deux endroits dans `index.html` : la partie `id="contact"` et la ligne `const EMAIL`.
 - Les textes sont dans les balises `<section>` de `index.html`.
 
+- Pour afficher de vrais avis clients, remplir la liste `const AVIS` : ils apparaissent tout seuls.
+- Les formules sont dans la partie `id="offres"`, les questions dans `id="faq"`.
+
 ## Crédits
 
 - 3D : [three.js](https://threejs.org), licence MIT

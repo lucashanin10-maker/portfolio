@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr" class="flat"><head><meta charset="utf-8">
+<meta name="description" content="Lucas Hanin crée des sites vitrines et des boutiques en ligne pour les entreprises, puis s’en occupe chaque mois. Travail à distance, partout.">
 <title>Lucas Hanin, création de sites</title>
-<meta name="claude:search" content="Portfolio en français de Lucas Hanin, création de sites internet à distance. Une table 3D fait avancer un rouleau de papier au défilement et monte et démonte une maquette par chapitre : atelier, chantier, île réglable, vignoble, maison, platine, serre, globe, boîte aux lettres. Fond clair. Trois sites fictifs (vin, architecture, musique) s’ouvrent en grand.">
+<meta name="claude:search" content="Portfolio en français de Lucas Hanin, création de sites internet à distance. Une table 3D fait avancer un rouleau de papier au défilement et monte et démonte une maquette par chapitre : atelier, boutique, chantier, île, vignoble, maison, platine, serre, globe. Méthode, formules, questions fréquentes et e-mail prérempli. Fond clair. Trois sites fictifs (vin, architecture, musique) s’ouvrent en grand.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@100..150,600..900&family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
@@ -38,6 +39,7 @@ header{position:fixed;z-index:3;inset:0 0 auto;display:flex;justify-content:spac
 header a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 header a:hover{text-decoration:underline;text-underline-offset:5px}
 header>a{font:900 20px/1 Anybody,"Arial Black",sans-serif;font-stretch:130%}
+.appel .sm{display:none}@media(min-width:900px){.appel{background:var(--ink);color:var(--bg);padding:0 18px;border-radius:6px}.appel:hover{text-decoration:none}}@media(max-width:899px){.lg{display:none!important}.appel .sm{display:inline}}
 #demonter{position:fixed;z-index:3;top:66px;right:max(5vw,16px);min-height:44px;padding:8px 16px;font-size:15px;background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}#demonter[aria-pressed=true]{background:var(--ink);color:var(--bg)}#demonter[hidden]{display:none}
 @media(min-width:900px){#demonter{top:auto;bottom:22px;background:var(--bg)}#demonter.g{right:auto;left:5vw}}
 nav{display:flex;gap:clamp(14px,2.4vw,32px)}
@@ -46,20 +48,37 @@ nav{display:flex;gap:clamp(14px,2.4vw,32px)}
 @media(max-width:899px){#accueil .txt{gap:12px}}
 @media(max-width:420px){nav{gap:12px;font-size:14px;flex:none}header>a{font-size:15px}}
 </style>
-<header><a href="#accueil">Lucas Hanin</a><nav aria-label="Navigation"><a href="#demos">Démos</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
+<header><a href="#accueil">Lucas Hanin</a><nav aria-label="Navigation"><a href="#demos">Démos</a><a href="#offres">Offres</a><a class="lg" href="#services">Suivi</a><a class="lg" href="#faq">Questions</a><a class="appel" href="#contact"><span class="lg">Parlons de votre projet</span><span class="sm">Contact</span></a></nav></header>
 <button type="button" id="demonter" aria-pressed="false" hidden>Démonter la maquette</button>
 <main>
 <section id="accueil" style="--b:#ffffff;--i:#15172b"><div class="pin"><div class="txt">
-<h1>Où que vous soyez, nous créons votre site</h1>
-<p>Création, contenus, maintenance : nous nous occupons de votre site du premier dessin au quotidien.</p>
-<div class="act"><a class="btn" href="#demos">Voir nos démos</a><a class="btn clair" href="#contact">Nous écrire</a></div>
+<h1>Un site pensé pour vous amener des clients</h1>
+<p>Être trouvé, donner confiance, recevoir des demandes. Où que vous soyez, nous créons votre site, puis nous le faisons vivre pour vous.</p>
+<div class="act"><a class="btn" href="#contact">Parlons de votre projet</a><a class="btn clair" href="#demos">Voir nos démos</a></div>
 <p class="note">Faites défiler : la maquette se démonte, le papier avance, la suivante se monte.</p>
 </div></div></section>
 
-<section id="methode" class="r" style="--b:#fff8dc;--i:#15172b"><div class="pin"><div class="txt">
-<h2>D’abord, les bonnes pièces au bon endroit</h2>
-<p>Un titre qui dit ce que vous faites, une image qui donne envie, un bouton qu’on trouve sans chercher. Nous posons cette structure avant de parler couleurs ou animation.</p>
-<p>C’est elle qui fait qu’un visiteur comprend, reste, puis vous écrit.</p>
+<style>
+dl{margin:0 0 18px;display:grid;gap:10px}dt{font-weight:600}dd{margin:0;max-width:48ch}
+ol.etapes{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:9px;counter-reset:e}.etapes li{counter-increment:e;display:grid;grid-template-columns:34px minmax(0,1fr);align-items:start}.etapes li::before{content:counter(e);font:800 24px/1.15 Anybody,"Arial Black",sans-serif}.etapes b{display:block;font-weight:600}
+@media(max-width:899px){dl,ol.etapes{gap:6px;font-size:15px;line-height:1.4;margin-bottom:12px}.etapes li{grid-template-columns:28px minmax(0,1fr)}.etapes li::before{font-size:19px}}
+</style>
+<section id="resultats" class="r" style="--b:#fff4e6;--i:#15172b"><div class="pin"><div class="txt">
+<h2>Ce que votre site doit vous rapporter</h2>
+<dl><div><dt>Plus de demandes</dt><dd>Appeler, écrire, réserver, commander : le bon bouton, visible sur chaque page.</dd></div>
+<div><dt>Plus de confiance</dt><dd>Une image soignée et des infos à jour, aussi nettes sur téléphone que sur ordinateur.</dd></div>
+<div><dt>Moins de temps perdu</dt><dd>Horaires, prix, catalogue : la réponse est en ligne avant qu’on vous pose la question.</dd></div></dl>
+<a class="btn" href="#contact">Parlons de votre projet</a>
+</div></div></section>
+
+<section id="methode" style="--b:#fff8dc;--i:#15172b"><div class="pin"><div class="txt">
+<h2>De l’idée au site en ligne, en cinq étapes</h2>
+<ol class="etapes"><li><span><b>On échange</b>Votre activité, vos clients, votre budget.</span></li>
+<li><span><b>On maquette</b>Vous voyez le futur site et vous corrigez.</span></li>
+<li><span><b>On crée</b>Design, textes, animations, version téléphone.</span></li>
+<li><span><b>On met en ligne</b>Vous validez, le site ouvre à votre adresse.</span></li>
+<li><span><b>On le fait vivre</b>Nouveautés et entretien, mois après mois.</span></li></ol>
+<a class="btn" href="#contact">Parlons de votre projet</a>
 </div></div></section>
 
 <style>
@@ -74,7 +93,7 @@ legend,.lab{font-weight:600;padding:0;margin-bottom:8px;display:block}
 input[type=range]{width:100%;max-width:340px;height:44px;accent-color:#1c43f0;margin:0 0 8px;display:block}
 @media(max-width:899px){#atelier p.x{display:none}fieldset{margin-bottom:10px}#atelier .lab{margin-bottom:0}}
 </style>
-<section id="atelier" style="--b:#e4f4ff;--i:#15172b"><div class="pin"><div class="txt">
+<section id="atelier" class="r" style="--b:#e4f4ff;--i:#15172b"><div class="pin"><div class="txt">
 <h2>À vous de régler la météo</h2>
 <p class="x">Changez l’heure, le vent, la matière : la maquette répond tout de suite. C’est ce genre de détail qui fait rester un visiteur.</p>
 <fieldset><legend>Moment</legend><div class="opts">
@@ -101,57 +120,90 @@ input[type=range]{width:100%;max-width:340px;height:44px;accent-color:#1c43f0;ma
 dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;color:#15172b}
 dialog[open]{display:flex;flex-direction:column}dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 16px;border-bottom:1px solid #15172b22;--i:#15172b;--b:#fff}dialog iframe{flex:1;width:100%;border:0}
 </style>
-<section id="demos" class="demo r" style="--b:#fff0f2;--i:#15172b"><div class="pin"><div class="txt">
+<section id="demos" class="demo" style="--b:#fff0f2;--i:#15172b"><div class="pin"><div class="txt">
 <h2>Un domaine viticole</h2><p>On change de cuvée, tout le site change de couleur, et la visite se réserve en deux gestes.</p>
 <div class="ecran"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><div class="vue"><iframe src="demos/vin.html" title="Aperçu du site Domaine Passeroche" tabindex="-1" loading="lazy"></iframe></div><button type="button" class="ouvre" data-f="vin" data-n="Domaine Passeroche" aria-label="Visiter le site Domaine Passeroche"></button></div>
 <div class="bas"><button type="button" data-f="vin" data-n="Domaine Passeroche">Visiter ce site</button><span class="note">Site fictif, imaginé pour ce portfolio</span></div>
 </div></div></section>
 
-<section id="maison" class="demo " style="--b:#fff3ea;--i:#15172b"><div class="pin"><div class="txt">
+<section id="maison" class="demo r" style="--b:#fff3ea;--i:#15172b"><div class="pin"><div class="txt">
 <h2>Un cabinet d’architecture</h2><p>On fait glisser l’heure de la journée et l’ombre tourne autour de la maison.</p>
 <div class="ecran"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><div class="vue"><iframe src="demos/architecte.html" title="Aperçu du site Versant Clair" tabindex="-1" loading="lazy"></iframe></div><button type="button" class="ouvre" data-f="architecte" data-n="Versant Clair" aria-label="Visiter le site Versant Clair"></button></div>
 <div class="bas"><button type="button" data-f="architecte" data-n="Versant Clair">Visiter ce site</button><span class="note">Site fictif, imaginé pour ce portfolio</span></div>
 </div></div></section>
 
-<section id="vinyle" class="demo r" style="--b:#f4efff;--i:#15172b"><div class="pin"><div class="txt">
+<section id="vinyle" class="demo" style="--b:#f4efff;--i:#15172b"><div class="pin"><div class="txt">
 <h2>Un label de musique</h2><p>On fouille dans le bac, on choisit une pochette, et le morceau se joue.</p>
 <div class="ecran"><div class="barre" aria-hidden="true"><i></i><i></i><i></i></div><div class="vue"><iframe src="demos/label.html" title="Aperçu du site Disques Pamplemousse" tabindex="-1" loading="lazy"></iframe></div><button type="button" class="ouvre" data-f="label" data-n="Disques Pamplemousse" aria-label="Visiter le site Disques Pamplemousse"></button></div>
 <div class="bas"><button type="button" data-f="label" data-n="Disques Pamplemousse">Visiter ce site</button><span class="note">Site fictif, imaginé pour ce portfolio</span></div>
 </div></div></section>
 
 <style>
-dl{margin:0;display:grid;gap:10px}dt{font-weight:600}dd{margin:0;max-width:46ch}
-@media(max-width:899px){dl{gap:6px;font-size:15px}}
+.large .txt{width:min(60vw,900px)}
+.choix{display:none}
+.formules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--i);border-radius:10px;overflow:hidden;background:#fff}
+.formules article{padding:20px 18px;display:flex;flex-direction:column;gap:10px}.formules article+article{border-left:2px solid var(--i)}.formules #o-suivi{background:var(--i);color:#fff}
+.formules h3{font:800 20px/1.1 Anybody,"Arial Black",sans-serif;font-stretch:112%;margin:0}.formules p{margin:0;font-size:16px}.formules ul{margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.4;display:grid;gap:6px}.formules strong{margin-top:auto;padding-top:6px}
+.formules .btn{min-height:44px;padding:10px 14px;font-size:15px;justify-content:center}#o-suivi .btn{background:#fff;color:#15172b}
+@media(max-width:899px){.large .txt{width:100%}.choix{display:flex;margin-bottom:10px}.choix label{flex:1}.choix span{justify-content:center;padding:8px 6px}.formules{grid-template-columns:minmax(0,1fr)}.formules article{display:none;padding:14px 16px;gap:8px}.formules article+article{border-left:0}.formules article.vu{display:flex}}
 </style>
+<section id="offres" class="large r" style="--b:#fff0ee;--i:#15172b"><div class="pin"><div class="txt">
+<h2>Trois formules, un seul interlocuteur</h2>
+<div class="opts choix" role="group" aria-label="Choisir une formule"><label><input type="radio" name="formule" id="fo-vitrine" value="vitrine" checked><span>Vitrine</span></label><label><input type="radio" name="formule" id="fo-boutique" value="boutique"><span>Boutique</span></label><label><input type="radio" name="formule" id="fo-suivi" value="suivi"><span>Suivi</span></label></div>
+<div class="formules">
+<article id="o-vitrine" class="vu"><h3>Site vitrine</h3><p>Pour présenter votre activité et recevoir des demandes.</p><ul><li>Accueil, services, contact</li><li>Textes et photos mis en valeur</li><li>Parfait sur téléphone</li><li>Boutons appel, e-mail ou WhatsApp</li></ul><strong>Sur devis</strong><a class="btn" data-type="t-vitrine" href="#contact">Demander un devis</a></article>
+<article id="o-boutique"><h3>Boutique</h3><p>Pour montrer vos produits et prendre des commandes.</p><ul><li>Tout le site vitrine</li><li>Catalogue par catégories</li><li>Fiches avec photos et prix</li><li>Commande en ligne ou par WhatsApp</li></ul><strong>Sur devis</strong><a class="btn" data-type="t-boutique" href="#contact">Demander un devis</a></article>
+<article id="o-suivi"><h3>Suivi mensuel</h3><p>Pour que votre site reste à jour sans y penser.</p><ul><li>Mises à jour et corrections</li><li>Vos nouveautés mises en ligne</li><li>Hébergement surveillé</li><li>Des modifications incluses chaque mois</li></ul><strong>Abonnement, sur devis</strong><a class="btn" data-type="t-suivi" href="#contact">Demander un devis</a></article>
+</div></div></div></section>
+
 <section id="services" style="--b:#eefaf0;--i:#15172b"><div class="pin"><div class="txt">
-<h2>Un site se crée, puis se cultive</h2>
-<p>Nous sommes là avant la mise en ligne, et surtout après :</p>
-<dl><div><dt>Création</dt><dd>Un site dessiné pour votre entreprise, adapté au téléphone et mis en ligne.</dd></div>
-<div><dt>Contenus</dt><dd>Nous alimentons votre site : textes, photos, produits, actualités.</dd></div>
-<div><dt>Maintenance</dt><dd>Mises à jour, corrections, surveillance : il continue de bien marcher.</dd></div></dl>
+<h2>Après la mise en ligne, vous n’avez rien à gérer</h2>
+<dl><div><dt>Mises à jour</dt><dd>Le site suit les navigateurs et les téléphones, sans que vous y touchiez.</dd></div>
+<div><dt>Sécurité</dt><dd>Nous surveillons le site et nous réparons ce qui casse.</dd></div>
+<div><dt>Nouveaux contenus</dt><dd>Envoyez-nous une photo et un prix : nous les mettons en ligne.</dd></div></dl>
+<p>Un site à jour rassure vos clients. Un site oublié les fait fuir.</p>
+<a class="btn" href="#contact">Parlons de votre projet</a>
 </div></div></section>
 
 <section id="partout" class="r" style="--b:#eaf7ff;--i:#15172b"><div class="pin"><div class="txt">
-<h2>Nous travaillons de partout, pour partout</h2>
-<p>Paris, Libreville, Montréal ou un village sans gare : votre adresse ne change rien. Appels vidéo, maquettes à commenter en ligne, mises à jour à distance, tout se fait à travers un écran.</p>
-<p>Et le but reste le même : ajouter de la valeur à votre activité, avec un site qui vous ressemble et qu’on retient.</p>
+<h2>Loin sur la carte, proches de votre projet</h2>
+<dl><div><dt>À distance, partout</dt><dd>Paris, Libreville, Montréal : tout se fait par appel, message et maquette en ligne.</dd></div>
+<div><dt>Un suivi clair</dt><dd>Vous voyez le site avancer et vous donnez votre avis à chaque étape.</dd></div>
+<div><dt>Une date, un prix</dt><dd>Les deux sont écrits dans le devis, avant de commencer.</dd></div></dl>
+<div id="avis" hidden></div>
+<a class="btn" href="#contact">Parlons de votre projet</a>
+</div></div></section>
+
+<style>
+details{border-top:2px solid var(--i)}details:last-of-type{border-bottom:2px solid var(--i);margin-bottom:18px}summary{cursor:pointer;font-weight:600;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:600 24px/1 "Instrument Sans",sans-serif}details[open] summary::after{content:"–"}details p{margin:0 0 14px;max-width:52ch}
+@media(max-width:899px){summary{min-height:44px;font-size:15px;line-height:1.25}details p{font-size:15px;line-height:1.4;margin-bottom:10px}details:last-of-type{margin-bottom:12px}}
+</style>
+<section id="faq" style="--b:#fffbe8;--i:#15172b"><div class="pin"><div class="txt">
+<h2>Les questions qu’on nous pose</h2>
+<details name="q" open><summary>Combien ça coûte ?</summary><p>Cela dépend du nombre de pages et des fonctions. Vous recevez un devis clair avant de vous engager.</p></details>
+<details name="q"><summary>Combien de temps faut-il ?</summary><p>Un site vitrine va plus vite qu’une boutique. La date est fixée au départ, une fois vos textes et vos photos réunis.</p></details>
+<details name="q"><summary>Qui fait quoi ?</summary><p>Vous connaissez votre métier : vous donnez les infos et vous validez. Nous faisons tout le reste.</p></details>
+<details name="q"><summary>Et si je veux changer quelque chose ?</summary><p>Avec le suivi mensuel, un message suffit. Sans abonnement, nous faisons la modification à la demande.</p></details>
+<details name="q"><summary>J’ai déjà un site, est-ce possible ?</summary><p>Oui. Nous pouvons le refaire, ou partir de ce qui marche déjà.</p></details>
+<a class="btn" href="#contact">Parlons de votre projet</a>
 </div></div></section>
 
 <style>
 textarea{width:100%;min-height:92px;font:16px/1.45 "Instrument Sans",system-ui,sans-serif;color:#15172b;background:#fff;border:2px solid #15172b;border-radius:6px;padding:12px;resize:vertical;display:block;margin-bottom:14px}
 #contact{height:100vh;height:100svh}
-#dit{margin:10px 0 0}
+#dit{margin:10px 0 0}@media(max-width:899px){#dit{font-size:14px;line-height:1.35}#contact textarea{min-height:76px;margin-bottom:10px}#contact fieldset{margin-bottom:8px}}
 </style>
-<section id="contact" style="--b:#ffffff;--i:#15172b"><div class="pin"><div class="txt">
+<section id="contact" class="r" style="--b:#ffffff;--i:#15172b"><div class="pin"><div class="txt">
 <h2><span style="white-space:nowrap">Parlez-nous</span> de votre projet</h2>
 <fieldset><legend>Il vous faut</legend><div class="opts">
 <label><input type="radio" name="type" id="t-vitrine" value="un site vitrine" checked><span>Un site vitrine</span></label>
 <label><input type="radio" name="type" id="t-boutique" value="une boutique en ligne"><span>Une boutique</span></label>
-<label><input type="radio" name="type" id="t-3d" value="une expérience 3D"><span>De la 3D</span></label></div></fieldset>
+<label><input type="radio" name="type" id="t-refonte" value="une refonte de mon site actuel"><span>Une refonte</span></label>
+<label><input type="radio" name="type" id="t-suivi" value="un suivi mensuel pour mon site"><span>Un suivi</span></label></div></fieldset>
 <label class="lab" for="projet">En quelques mots</label>
 <textarea id="projet" maxlength="1500" placeholder="Votre activité, votre délai, un site que vous aimez"></textarea>
 <a class="btn" id="envoyer" href="mailto:lucas.hanin10@gmail.com">Envoyer mon message</a>
-<p id="dit">Votre messagerie s’ouvre avec le message déjà écrit. Vous préférez votre boîte en ligne ? <a id="gmail" href="https://mail.google.com/mail/?view=cm&amp;to=lucas.hanin10@gmail.com" target="_blank" rel="noopener">Gmail</a> ou <a id="outlook" href="https://outlook.live.com/mail/0/deeplink/compose?to=lucas.hanin10@gmail.com" target="_blank" rel="noopener">Outlook</a></p>
+<p id="dit">Votre messagerie s’ouvre avec le message déjà écrit. Vous préférez votre boîte en ligne&nbsp;? <a id="gmail" href="https://mail.google.com/mail/?view=cm&amp;to=lucas.hanin10@gmail.com" target="_blank" rel="noopener">Gmail</a> ou <a id="outlook" href="https://outlook.live.com/mail/0/deeplink/compose?to=lucas.hanin10@gmail.com" target="_blank" rel="noopener">Outlook</a></p>
 <p class="note" style="margin:0">Notre adresse : lucas.hanin10@gmail.com</p>
 </div></div></section>
 </main>
@@ -170,6 +222,11 @@ const lettre = () => {
   $('#gmail').href = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${objet}&body=${corps}`;
   $('#outlook').href = `https://outlook.live.com/mail/0/deeplink/compose?to=${EMAIL}&subject=${objet}&body=${corps}`;
 };
+for (const a of document.querySelectorAll('[data-type]')) a.addEventListener('click', () => { $('#' + a.dataset.type).checked = true; lettre(); });
+for (const e of document.querySelectorAll('[name=formule]')) e.addEventListener('change', () => { for (const a of document.querySelectorAll('.formules article')) a.classList.toggle('vu', a.id === 'o-' + e.value); });
+/* Avis clients : ajoute ici de vrais avis, ils s'afficheront tout seuls. Exemple : { texte: '…', nom: 'Prénom, entreprise' } */
+const AVIS = [];
+if (AVIS.length) { const z = $('#avis'); z.hidden = false; for (const v of AVIS) { const q = document.createElement('blockquote'), c = document.createElement('cite'); q.textContent = v.texte; c.textContent = v.nom; q.append(document.createElement('br'), c); q.style.margin = '0 0 14px'; z.append(q); } }
 for (const x of ['input', 'change']) $('#contact').addEventListener(x, lettre); lettre();
 
 /* ---------- Écrans des démos ---------- */
@@ -241,7 +298,7 @@ const cypres = h => { const o = tour([[0, 0], [.16 * h, .12 * h], [.17 * h, .35 
 const pion = (c, casque) => lot(tour([[0, 0], [.2, 0], [.22, .06], [.14, .3], [.1, .52], [0, .54]], c, 0, 0, 0, 28), boule(.14, '#f0c39c', 0, .66, 0), ...(casque ? [tour([[.0, .84], [.1, .82], [.16, .7], [.21, .69], [.21, .67], [0, .67]], casque, 0, 0, 0, 28)] : []));
 
 /* ---------- Stations : p(objet, retard, façon de se déplier) ---------- */
-const stations = [], f = (nom, w, h, yaw, pitch, bati) => { const g = new T.Group(), pieces = [], etat = { g, pieces, w, h, yaw, pitch, maj: null }; const p = (o, r = 0, m = 'monte') => { g.add(o); pieces.push({ o, r, m, y: o.position.y, z: o.position.z, rx: o.rotation.x, s: o.scale.clone() }); return o; }; etat.maj = bati(p, g) || null; scene.add(g); stations.push(etat); };
+const stations = [], f = (nom, w, h, yaw, pitch, bati) => { const g = new T.Group(), pieces = [], etat = { nom, g, pieces, w, h, yaw, pitch, maj: null }; const p = (o, r = 0, m = 'monte') => { g.add(o); pieces.push({ o, r, m, y: o.position.y, z: o.position.z, rx: o.rotation.x, s: o.scale.clone() }); return o; }; etat.maj = bati(p, g) || null; scene.add(g); stations.push(etat); };
 
 /* 1. L'atelier */
 const ecranSite = toile(1024, 640, (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.fillStyle = '#ff4433'; x.fillRect(0, 0, w, 70); x.fillStyle = '#fff'; for (const i of [0, 1, 2]) { x.beginPath(); x.arc(40 + i * 34, 35, 10, 0, 7); x.fill(); } x.fillStyle = '#15172b'; x.fillRect(60, 130, 400, 46); x.fillRect(60, 194, 300, 46); x.fillStyle = '#b9bccb'; for (const i of [0, 1, 2]) x.fillRect(60, 275 + i * 30, 360 - i * 50, 13); x.fillStyle = '#ff4433'; x.fillRect(60, 390, 180, 58); x.fillStyle = '#cfeaff'; x.fillRect(540, 120, 430, 330); x.fillStyle = '#ffd23b'; x.beginPath(); x.arc(850, 210, 48, 0, 7); x.fill(); x.fillStyle = '#1c43f0'; x.beginPath(); x.moveTo(540, 450); x.lineTo(700, 230); x.lineTo(800, 360); x.lineTo(870, 290); x.lineTo(970, 450); x.fill(); ['#ffb8d2', '#a9dfb4', '#ffd98a'].forEach((c, i) => { x.fillStyle = c; x.fillRect(60 + i * 310, 500, 290, 140); }); });
@@ -412,9 +469,57 @@ f('boite', 11, 7.6, -.45, .32, p => {
   return t => { const k = (t * .28) % 1, q = smooth(k / .8); vole.position.set(mix(-3.6, 0, q), 4.6 + sin(q * PI) * 1.7, mix(4.2, .6, q)); vole.rotation.set(-.3 + q * .3, mix(-.9, 0, q), sin(q * TAU) * .35); vole.userData.sc = k > .72 ? max(.001, 1 - (k - .72) / .08) : min(1, k * 8); ch.rotation.x = 1.25 + sin(t * 1.4) * .04; vo.forEach((o, i) => { const a = t * .4 + o.userData.k; o.position.set(cos(a) * 4.2, 5.9 + sin(a * 2) * .5 + i * .6, sin(a) * 2.6 - .6); o.rotation.y = -a + (i ? 0 : 0); o.rotation.z = .3; }); };
 });
 
+/* 10. La boutique qui reçoit du monde */
+f('boutique', 11, 7.4, .42, .36, p => {
+  p(boite(9.4, .18, 8, '#f3ead9', 0, 0, 0, .06), 0); p(boite(9.4, .04, 1.7, '#d8d3ca', 0, .17, 2.6, .01), .05);
+  p(boite(4.6, 3.3, 3, '#ffffff', -1.7, .18, -1.9, .05), .1); p(boite(4.9, .3, 3.3, laque('#1c43f0'), -1.7, 3.46, -1.9, .06), .35, 'tombe');
+  const st = []; for (let i = 0; i < 9; i++) { const o = boite(.5, .07, 1.25, i % 2 ? '#ffffff' : laque('#ff4433'), -3.7 + i * .5, 0, .62, .03); st.push(o); const b = cyl(.25, .25, .07, i % 2 ? '#ffffff' : laque('#ff4433'), 0, 0, 0, 20); b.scale.z = .5; b.position.set(-3.7 + i * .5, .035, 1.24); st.push(b); } const store = lot(...st); store.position.set(0, 2.6, -.3); store.rotation.x = .3; p(store, .45, 'pousse');
+  p(lot(boite(2.5, 1.7, .1, boisM('#c98a50'), 0, 0, 0, .03), boite(2.3, 1.5, .08, lueur('#ffe9b8', .55), 0, .1, .03, .02), ...[0, 1, 2, 3].map(i => boite(.36, .4 + (i % 2) * .25, .16, ['#ff8fb1', '#7ccbf5', '#ffd23b', '#25a066'][i], -.82 + i * .54, .12, .12, .06))), .3, 'pousse').position.set(-2.6, .65, -.42);
+  const porte = p(lot(boite(1.05, 2.1, .1, '#22366e', .525, 0, 0, .03), boite(.75, 1.2, .06, verre('#dff3ff', .7), .525, .7, .05, .02), boule(.06, metal('#e2b65a'), .92, 1, .1)), .3, 'pousse'); porte.position.set(-.75, .18, -.36);
+  const en1 = toile(512, 128, (x, w, h) => { x.fillStyle = '#ffd23b'; x.fillRect(0, 0, w, h); x.fillStyle = '#15172b'; x.font = '800 74px "Arial Black",Arial'; x.textAlign = 'center'; x.fillText('OUVERT', w / 2, 90); }); p(lot(boite(2.7, .72, .16, laque('#ffd23b'), 0, 0, 0, .06), image(2.6, .62, en1, 0, .36, .09, .1)), .6, 'tombe').position.set(-1.7, 3.8, -.4);
+  /* le téléphone d'où sortent les clients */
+  const page = toile(320, 640, (x, w, h) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, h); x.fillStyle = '#ff4433'; x.fillRect(0, 0, w, 96); x.fillStyle = '#ffe1b8'; x.fillRect(22, 120, 276, 180); x.fillStyle = '#ff8fb1'; x.beginPath(); x.arc(160, 210, 60, 0, 7); x.fill(); x.fillStyle = '#15172b'; x.fillRect(22, 326, 220, 26); x.fillRect(22, 364, 160, 26); x.fillStyle = '#c3c6d4'; x.fillRect(22, 412, 260, 12); x.fillRect(22, 434, 220, 12); x.fillStyle = '#1c43f0'; x.fillRect(22, 480, 276, 78); x.fillStyle = '#fff'; x.font = '700 34px Arial'; x.textAlign = 'center'; x.fillText('Commander', 160, 531); });
+  p(en(lot(boite(2.5, 4.7, .32, laque('#15172b'), 0, 0, 0, .15), image(2.2, 4.35, page, 0, 2.35, .17, .8), boite(.6, .08, .02, '#3a3d4c', 0, 4.42, .175, .01)), 3, .18, -1.6, -.3), .25, 'pousse');
+  const pop = p(lot(boite(1.7, .62, .16, laque('#25a066'), 0, 0, 0, .15), cyl(.17, .17, .05, '#ffffff', 0, 0, 0), boite(.8, .09, .04, '#ffffff', .22, .36, .08, .02), boite(.55, .09, .04, '#d2f2dd', .1, .19, .08, .02)), .7, 'pousse'); pop.children[1].rotation.x = PI / 2; pop.children[1].position.set(-.52, .31, .09); pop.position.set(3.4, 4.5, -.9);
+  const gens = ['#1c43f0', '#ff7a3d', '#25a066', '#ff5d7a', '#8a5cff'].map((c, i) => { const g = lot(pion(c)); p(g, .5 + i * .05, 'pousse'); g.position.set(0, .2, 1); return g; });
+  [[4.1, 2.4, .8], [-4.2, .8, 1]].forEach(([x, z, k], i) => p(en(lot(pot(.42 * k, .6 * k, '#ffffff'), en(plante(9, 1.1 * k, .28, ['#25a066', '#38b979']), 0, .5 * k, 0)), x, .18, z), .5 + i * .05, 'pousse'));
+  const chemin = new T.CatmullRomCurve3([[3, .2, -.9], [2.8, .2, 1.2], [1.6, .2, 2.5], [.3, .2, 1.8], [-.2, .2, .2]].map(v => new T.Vector3(...v))), v = new T.Vector3();
+  return t => { gens.forEach((g, i) => { const k = (t * .075 + i / 5) % 1; chemin.getPointAt(k, v); g.position.set(v.x, .2 + abs(sin(t * 5 + i * 2)) * .13, v.z); g.userData.sc = max(.001, smooth(k * 9) * smooth((1 - k) * 9)); g.rotation.z = sin(t * 5 + i * 2) * .06; }); const a = (t * .375) % 1; pop.userData.dy = 0; pop.userData.sc = 1 + max(0, sin(a * PI * 6)) * (a < .17 ? .16 : 0); porte.rotation.y = -.55 - sin(t * .9) * .35; };
+});
+
+/* 11. Les trois formules */
+f('offres', 11, 6.6, .45, .38, p => {
+  const socle = (c, x, z, h) => p(cyl(1.62, 1.72, h, laque(c), x, 0, z, 64), .05); socle('#7ccbf5', -2.9, .9, .7); socle('#ffd23b', .15, -1.7, 1.15); socle('#ff4433', 3, .9, .7);
+  /* vitrine : une page sur pied */
+  const a = p(lot(cyl(.7, .75, .12, metal()), cyl(.08, .08, .9, metal(), 0, .1), boite(2.5, 1.75, .16, '#ffffff', 0, .95, 0, .07), image(2.35, 1.5, ecranSite, 0, 1.82, .09, .6)), .35, 'pousse'); a.position.set(-2.9, .7, .9);
+  /* boutique : un caddie plein */
+  const mt = metal('#c9ced9'), g = []; for (let i = 0; i <= 5; i++) { const x = -.85 + i * .34; for (const z of [-.5, .5]) g.push(tige([x, .75, z * .8], [x * 1.12, 1.65, z], .028, mt)); } for (const y of [.75, 1.2, 1.65]) { const k = 1 + (y - .75) * .13, w = .8 + (y - .75) * .22; for (const z of [-.5, .5]) g.push(tige([-.85 * k, y, z * w], [.85 * k, y, z * w], .03, mt)); for (const x of [-.85, .85]) g.push(tige([x * k, y, -.5 * w], [x * k, y, .5 * w], .03, mt)); } g.push(boite(1.7, .05, .8, mt, 0, .72, 0, .01), tige([.95, 1.65, -.5], [1.4, 1.95, -.5], .03, mt), tige([.95, 1.65, .5], [1.4, 1.95, .5], .03, mt), tige([1.4, 1.95, -.55], [1.4, 1.95, .55], .06, laque('#ff4433')), ...[-.6, .6].flatMap(x => [-.35, .35].map(z => { const o = cyl(.15, .15, .1, '#22252e', x, 0, z, 24); o.rotation.x = PI / 2; o.position.y = .15; return o; })), ...[-.6, .6].flatMap(x => [-.35, .35].map(z => tige([x, .2, z], [x, .75, z], .03, mt))));
+  const b = p(lot(...g, boite(.6, .7, .55, '#ff8fb1', -.45, .8, 0, .05), boite(.5, .95, .5, laque('#1c43f0'), .15, .8, .05, .05), boite(.45, .6, .6, '#a9dfb4', .62, .8, 0, .05), boule(.24, laque('#ff7a3d'), -.45, 1.72, .05)), .45, 'pousse'); b.position.set(.15, 1.15, -1.7); b.rotation.y = -.35;
+  /* suivi : un calendrier et deux engrenages */
+  const cal = toile(256, 256, (x, w) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, w); x.fillStyle = '#ff4433'; x.fillRect(0, 0, w, 56); for (let i = 0; i < 20; i++) { x.fillStyle = i === 11 ? '#25a066' : '#d9dce6'; x.fillRect(18 + i % 5 * 46, 74 + floor(i / 5) * 44, 34, 32); } }); const roue = (R, n, c) => { const q = []; for (let i = 0; i < n * 4; i++) { const an = i / (n * 4) * TAU, r = i % 4 < 2 ? R : R * .8; q.push([cos(an) * r, sin(an) * r]); } const o = lot(plaque(q, .2, laque(c), 0, 0, 0, .03), cyl(R * .3, R * .3, .3, '#ffffff', 0, 0, 0)); o.children[1].rotation.x = PI / 2; o.children[1].position.z = .1; return o; }; const r1 = roue(.62, 9, '#ffd23b'), r2 = roue(.4, 7, '#1c43f0'); r1.position.set(.85, .75, .45); r2.position.set(.62, 1.74, .45);
+  const c = p(lot(boite(1.9, 1.95, .2, '#ffffff', -.2, .1, 0, .06), image(1.75, 1.75, cal, -.2, 1.05, .11, .15), r1, r2), .55, 'pousse'); c.position.set(3, .7, .9); c.rotation.y = -.12;
+  p(en(pion('#25a066'), -.7, 0, 2.9, .3), .6, 'tombe'); p(en(pion('#8a5cff'), .6, 0, 3.2, -.2), .65, 'tombe');
+  const L = { vitrine: a, boutique: b, suivi: c }; return t => { const v = $('[name=formule]:checked').value; for (const k in L) { const o = L[k]; o.userData.dy = (o.userData.dy || 0) + ((small && k === v ? .45 : 0) + sin(t * 1.5 + k.length) * .05 - (o.userData.dy || 0)) * .12; } r1.rotation.z = t * .8; r2.rotation.z = -t * .8 * 9 / 7 + .2; a.rotation.y = .1 + sin(t * .7) * .12; b.rotation.y = -.35 + sin(t * .6) * .12; };
+});
+
+/* 12. Les questions */
+f('faq', 11, 8, -.4, .3, p => {
+  p(cyl(2.2, 2.35, .4, laque('#1c43f0'), 0, 0, -.6, 72), .05); const ro = laque('#ff4433');
+  const q = p(lot(tube([[-1.35, 4.9, 0], [-1.05, 6, 0], [0, 6.5, 0], [1.15, 6, 0], [1.4, 4.9, 0], [.85, 4, 0], [.1, 3.3, 0], [0, 2.3, 0]], .46, ro), boule(.46, ro, -1.35, 4.9, 0), boule(.46, ro, 0, 2.3, 0), boule(.56, ro, 0, 1.05, 0)), .25, 'pousse'); q.position.set(0, .3, -.6);
+  const bulle = (c, w, h, s) => { const r = .34, pts = []; for (const [cx, cy, a0] of [[w / 2 - r, h - r, 0], [-w / 2 + r, h - r, PI / 2], [-w / 2 + r, r, PI], [w / 2 - r, r, PI * 1.5]]) { for (let i = 0; i <= 6; i++) pts.push([cx + cos(a0 + i / 6 * PI / 2) * r, cy + sin(a0 + i / 6 * PI / 2) * r]); if (a0 === PI) pts.push(...(s > 0 ? [[-w * .28, 0], [-w * .36, -.5], [-w * .08, 0]] : [[w * .08, 0], [w * .36, -.5], [w * .28, 0]])); } const o = lot(plaque(pts, .24, laque(c), 0, 0, 0, .05), ...[-1, 0, 1].map(i => boule(.14, '#ffffff', i * .45, h / 2, .32))); return o; };
+  const b1 = p(bulle('#25a066', 2.4, 1.35, 1), .5, 'pousse'), b2 = p(bulle('#ff7a3d', 2.2, 1.25, -1), .58, 'pousse'), b3 = p(bulle('#8a5cff', 1.9, 1.1, 1), .64, 'pousse'); b1.position.set(3.2, 2.3, .9); b2.position.set(-3.2, 2.1, 1.1); b3.position.set(3.1, 5, -1.6);
+  p(en(pion('#1c43f0'), 2.2, 0, 1.5, .4), .45, 'tombe').scale.setScalar(1.7); p(en(pion('#ff5d7a'), -2.2, 0, 1.7, -.4), .5, 'tombe').scale.setScalar(1.7);
+  p(en(lot(...['#ffd23b', '#1c43f0', '#ff8fb1', '#25a066'].map((c, i) => { const o = lot(boite(1.5 - i * .12, .22, 1, laque(c), 0, 0, 0, .04), boite(1.4 - i * .12, .14, .94, '#fffaf0', .04, .04, .05, .01)); o.position.y = i * .23; o.rotation.y = (i - 1.5) * .16; return o; })), -3.4, 0, -2, .4), .4, 'pousse'); p(en(lot(pot(.5, .7, '#ffffff'), en(plante(11, 1.3, .3, ['#25a066', '#38b979']), 0, .6, 0)), 3.6, 0, -3), .45, 'pousse');
+  const B2 = [b1, b2, b3]; return t => { q.rotation.y = sin(t * .6) * .35; B2.forEach((b, i) => { b.userData.dy = sin(t * 1.2 + i * 2) * .14; for (let k = 1; k < 4; k++) b.children[k].position.y = [1.35, 1.25, 1.1][i] / 2 + max(0, sin(t * 4 - k * .7 + i * 2)) * .14; }); };
+});
+
+/* ordre des maquettes, chapitre par chapitre */
+{ const O = ['atelier', 'boutique', 'chantier', 'ile', 'vin', 'maison', 'platine', 'offres', 'serre', 'globe', 'faq', 'boite']; stations.sort((a, b) => O.indexOf(a.nom) - O.indexOf(b.nom)); }
+const DER = stations.length - 1, ou = n => stations.findIndex(s => s.nom === n), ILE = ou('ile'), MAIS = ou('maison');
+
 /* ---------- La machine : deux rouleaux et un papier sans fin ---------- */
 const ZA = -6.7, ZB = 5.7, LARG = 10.8, PAS = 14.5, RANGS = 230;
-const PAPIER = ['#ffd6ce', '#ffe48f', '#9fd6ff', '#f7b3c0', '#ffc9a3', '#d3c0ff', '#b0e3ba', '#a8dcf8', '#ffbfb5'].map(c => new T.Color(c));
+const PAPIER = ['#ffd6ce', '#ffd3a1', '#ffe48f', '#9fd6ff', '#f7b3c0', '#ffc9a3', '#d3c0ff', '#ffb3a6', '#b0e3ba', '#a8dcf8', '#ffe07d', '#ffbfb5'].map(c => new T.Color(c));
 const trame = toile(512, 512, (x, w) => { x.fillStyle = '#fff'; x.fillRect(0, 0, w, w); x.strokeStyle = 'rgba(30,40,90,.10)'; for (let i = 0; i <= 8; i++) { x.lineWidth = i % 4 ? 1.5 : 3.5; x.beginPath(); x.moveTo(0, i * 64); x.lineTo(w, i * 64); x.moveTo(i * 64, 0); x.lineTo(i * 64, w); x.stroke(); } }); trame.wrapS = trame.wrapT = T.RepeatWrapping;
 const pg = new T.BufferGeometry(), pp = new Float32Array(RANGS * 6), pn = new Float32Array(RANGS * 6), pu = new Float32Array(RANGS * 4), pc = new Float32Array(RANGS * 6), pi = []; for (let i = 0; i < RANGS - 1; i++) { const a = i * 2; pi.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); } pg.setIndex(pi); for (const [k, a, n] of [['position', pp, 3], ['normal', pn, 3], ['uv', pu, 2], ['color', pc, 3]]) pg.setAttribute(k, new T.BufferAttribute(a, n).setUsage(T.DynamicDrawUsage));
 const papier = new T.Mesh(pg, new T.MeshPhysicalMaterial({ map: trame, vertexColors: true, roughness: .85, side: T.DoubleSide, envMapIntensity: .8 })); papier.receiveShadow = papier.castShadow = true; papier.frustumCulled = false; scene.add(papier);
@@ -422,8 +527,8 @@ const spire = toile(256, 256, (x, w) => { x.fillStyle = '#fff'; x.fillRect(0, 0,
 const rouleau = () => { const g = new T.CylinderGeometry(1, 1, LARG - .02, 72), m = new T.MeshStandardMaterial({ color: '#fff', roughness: .85 }), b = new T.MeshStandardMaterial({ map: spire, roughness: .9 }), o = new T.Mesh(g, [m, b, b]); o.rotation.z = PI / 2; o.castShadow = o.receiveShadow = true; const w = new T.Group(); w.add(o); const axe = new T.Group(), ba = cyl(.2, .2, LARG + 1.9, boisM('#c98a50'), 0, 0, 0); ba.rotation.z = PI / 2; ba.position.set(0, 0, 0); axe.add(ba); for (const s of [-1, 1]) { const k = cyl(.42, .42, .5, laque('#ff4433'), 0, 0, 0); k.rotation.z = PI / 2; k.position.set(s * (LARG / 2 + 1.15), 0, 0); axe.add(k); const m2 = boite(.16, .18, .5, '#ffffff', 0, 0, 0, .04); m2.position.set(s * (LARG / 2 + 1.41), 0, .16); axe.add(m2); } w.add(axe); scene.add(w); return { w, o, axe }; };
 const RA = rouleau(), RB = rouleau(), bt = boisM('#e3b47e');
 { for (const s of [-1, 1]) { const x = s * (LARG / 2 + .55); scene.add(boite(.36, .5, ZB - ZA + 1.4, bt, x, -1.75, (ZA + ZB) / 2, .08)); for (const z of [ZA, ZB]) { scene.add(boite(.4, 2.5, 1, bt, x, SOL + .35, z, .12), boite(.7, .35, 1.9, bt, x, SOL, z, .1)); } } scene.add(boite(LARG, .2, ZB - ZA - .3, bt, 0, -.34, (ZA + ZB) / 2, .04)); for (const z of [ZA + 2.4, ZB - 2.4]) scene.add(boite(LARG + 1, .3, .4, bt, 0, -1.65, z, .06)); }
-const zone = (v, c) => { const q = clamp(v, 0, 8), i = min(7, floor(q)), k = smooth((q - i - .5) * PAS / .12 + .5); return c.copy(PAPIER[i]).lerp(PAPIER[i + 1], k); }, tc = new T.Color();
-function deroule(ps) { const r1 = 1.75 - ps / 8 * .85, r2 = .9 + ps / 8 * .85, A = 2.5, l1 = r1 * A, l2 = r2 * A, tot = l1 + (ZB - ZA) + l2; 
+const zone = (v, c) => { const q = clamp(v, 0, DER), i = min(DER - 1, floor(q)), k = smooth((q - i - .5) * PAS / .12 + .5); return c.copy(PAPIER[i]).lerp(PAPIER[i + 1], k); }, tc = new T.Color();
+function deroule(ps) { const r1 = 1.75 - ps / DER * .85, r2 = .9 + ps / DER * .85, A = 2.5, l1 = r1 * A, l2 = r2 * A, tot = l1 + (ZB - ZA) + l2; 
   for (let i = 0; i < RANGS; i++) { const s = i / (RANGS - 1) * tot - l1; let y, z, ny = 1, nz = 0; if (s < 0) { const a = -s / r1; z = ZA - sin(a) * r1; y = -r1 + cos(a) * r1; ny = cos(a); nz = -sin(a); } else if (s > ZB - ZA) { const a = (s - ZB + ZA) / r2; z = ZB + sin(a) * r2; y = -r2 + cos(a) * r2; ny = cos(a); nz = sin(a); } else { z = ZA + s; y = 0; }
     const v = ps - (ZA + s) / PAS; zone(v, tc); for (const k of [0, 1]) { const j = i * 6 + k * 3; pp[j] = (k - .5) * LARG; pp[j + 1] = y; pp[j + 2] = z; pn[j + 1] = ny; pn[j + 2] = nz; pn[j] = 0; pc[j] = tc.r; pc[j + 1] = tc.g; pc[j + 2] = tc.b; pu[i * 4 + k * 2] = k * LARG / 5.4; pu[i * 4 + k * 2 + 1] = v * PAS / 5.4; } }
   for (const k of ['position', 'normal', 'uv', 'color']) pg.attributes[k].needsUpdate = true; const d = ps * PAS; for (const [R, r, z] of [[RA, r1, ZA], [RB, r2, ZB]]) { R.w.position.set(0, -r, z); R.o.scale.set(r - .02, 1, r - .02); R.o.material[0].color.copy(zone(R === RA ? ps + .55 : ps - .5, tc)); R.axe.rotation.x = d / r; } }
@@ -450,7 +555,7 @@ let ouvert = 0, dm = 0; const bd = $('#demonter'); bd.hidden = false; const basc
 const secs = [...document.querySelectorAll('section')], txt = secs.map(s => s.querySelector('.txt')), css = secs.map(s => ['--b', '--i'].map(k => s.style.getPropertyValue(k).match(/\w\w/g).map(h => parseInt(h, 16))));
 let W = 1, H = 1, tops = [], txtH = [], wide = true, dpr = min(devicePixelRatio || 1, 2), time = 0, ps = 0, glisse = 0, tire = null, shown = -1; const souris = { x: 0, y: 0 }, par = { x: 0, y: 0 };
 function size() { W = innerWidth; H = innerHeight; wide = W >= 900; gl.setPixelRatio(dpr); gl.setSize(W, H, false); cam.aspect = W / H; tops = secs.map(s => s.offsetTop); txtH = txt.map(e => e.offsetHeight); }
-const region = i => { if (wide) return i > 2 && i < 6 ? [i % 2 ? .185 : .815, .54, .33, .62] : [i % 2 ? .28 : .72, .53, .52, .8]; const free = max(.16, (H - txtH[i] - 24 - 64) / H); return [.5, 64 / H + free * .47, 1.02, min(.5, free * .8)]; };
+const region = i => { if (wide) return secs[i].matches('.demo,.large') ? [i % 2 ? .185 : .815, .54, .33, .62] : [i % 2 ? .28 : .72, .53, .52, .8]; const free = max(.16, (H - txtH[i] - 24 - 64) / H); return [.5, 64 / H + free * .47, 1.02, min(.5, free * .8)]; };
 function shot(i) { const s = stations[i], r = region(i), t = Math.tan(cam.fov * PI / 360) * 2; return { r, d: max((s.h + 4) / (t * r[3]), 17.4 / (t * r[2] * W / H)) + 3, y: s.h / 2 - 2, yaw: s.yaw, pitch: s.pitch }; }
 function paint(a, b, t) {
   const k = smooth((t - .3) / .4), rgb = j => `rgb(${css[a][j].map((v, n) => Math.round(mix(v, css[b][j][n], k)))})`, key = [a, k, css[a][0], css[b][0]].join();
@@ -460,20 +565,20 @@ addEventListener('pointermove', e => { souris.x = e.clientX / W * 2 - 1; souris.
 let bas = null; addEventListener('pointerdown', e => { bas = e.target.closest?.('.txt,header,dialog,#demonter') ? null : [e.clientX, e.clientY]; if (bas && e.pointerType === 'mouse') { tire = e.clientX; e.preventDefault(); } });
 addEventListener('pointerup', e => { tire = null; if (bas && hypot(e.clientX - bas[0], e.clientY - bas[1]) < 6) bascule(ouvert ? 0 : 1); bas = null; }); addEventListener('pointercancel', () => tire = bas = null);
 const MOMENTS = { jour: [0, 0, '#e4f4ff', '#15172b'], soir: [0, 1, '#ffe1cf', '#15172b'], nuit: [1, 0, '#131a3d', '#ffffff'] };
-for (const e of document.querySelectorAll('[name=moment]')) e.onchange = () => { const [n, s, b, i] = MOMENTS[e.value]; ile.but = n; ile.butS = s; secs[2].style.setProperty('--b', b); secs[2].style.setProperty('--i', i); css[2] = [b, i].map(c => c.match(/\w\w/g).map(h => parseInt(h, 16))); };
-for (const e of document.querySelectorAll('[name=matiere]')) e.onchange = () => stations[2].g.userData.matieres(e.value);
+for (const e of document.querySelectorAll('[name=moment]')) e.onchange = () => { const [n, s, b, i] = MOMENTS[e.value]; ile.but = n; ile.butS = s; secs[ILE].style.setProperty('--b', b); secs[ILE].style.setProperty('--i', i); css[ILE] = [b, i].map(c => c.match(/\w\w/g).map(h => parseInt(h, 16))); };
+for (const e of document.querySelectorAll('[name=matiere]')) e.onchange = () => stations[ILE].g.userData.matieres(e.value);
 $('#vent').oninput = e => ile.vent = e.target.value / 100;
 const cJour = new T.Color('#fff4e6'), cSoir = new T.Color('#ff9a5c'), cNuit = new T.Color('#7f97ff');
 function step(dt) {
   time += dt; saut += dt; const y = scrollY; let a = 0; while (a < stations.length - 1 && y >= tops[a + 1]) a++; const b = min(a + 1, stations.length - 1), t = b === a ? 0 : clamp((y - (tops[b] - H)) / H); paint(a, b, t);
-  if (a > 2 && a < 6) { const v = vues[a - 3], g = calm ? 0 : smooth(((y - tops[a]) / (tops[b] - H - tops[a]) - .12) / .8); v.firstChild.style.transform = `translateY(${-g * v._m}px) scale(${v._k})`; }
+  const v = secs[a].querySelector('.vue'); if (v) { const g = calm ? 0 : smooth(((y - tops[a]) / (tops[b] - H - tops[a]) - .12) / .8); v.firstChild.style.transform = `translateY(${-g * v._m}px) scale(${v._k})`; }
   const but = a + (b > a ? smooth((t - .02) / .96) : 0); ps = calm ? but : ps + (but - ps) * min(1, dt * 7); if (abs(but - ps) < .0004) ps = but; deroule(ps);
   if (ouvert && abs(ps - Math.round(ps)) > .25) bascule(0); dm = calm ? ouvert : dm + (ouvert - dm) * min(1, dt * 3.2); const intro = calm ? 1 : smooth((time - .15) / 1.2); stations.forEach((S, i) => { const dz = (ps - i) * PAS; S.g.visible = abs(dz) < 13; if (!S.g.visible) return; S.g.position.z = dz - .5; range(i); S.maj?.(calm ? 1.2 : time, calm ? 0 : dt); plie(S, dz - .5, intro);
     ecarte(i, calm ? (i === Math.round(ps) ? ouvert : 0) : max(smooth((abs(dz) - .25) / 3.4), i === Math.round(ps) ? dm : 0, 1 - smooth((time - 1) / 2.4))); });
-  const i0 = min(7, floor(ps)), e = smooth(ps - i0), p = shot(i0), q = shot(i0 + 1), G = k => mix(p[k], q[k], e), R = n => mix(p.r[n], q.r[n], e); par.x += (souris.x - par.x) * min(1, dt * 3); par.y += (souris.y - par.y) * min(1, dt * 3); if (tire === null) glisse *= 1 - min(1, dt * 1.2);
+  const i0 = min(DER - 1, floor(ps)), e = smooth(ps - i0), p = shot(i0), q = shot(i0 + 1), G = k => mix(p[k], q[k], e), R = n => mix(p.r[n], q.r[n], e); par.x += (souris.x - par.x) * min(1, dt * 3); par.y += (souris.y - par.y) * min(1, dt * 3); if (tire === null) glisse *= 1 - min(1, dt * 1.2);
   const yaw = G('yaw') + (calm ? 0 : par.x * .13 + sin(time * .25) * .04) + glisse, pit = G('pitch') + sin(e * PI) * .12 - (calm ? 0 : par.y * .05), recul = max(dm, sin(e * PI) * .55), d = G('d') * (1 + recul * .2); const cy = G('y') + recul * 1.5; cam.position.set(sin(yaw) * cos(pit) * d, cy + sin(pit) * d, cos(yaw) * cos(pit) * d); cam.lookAt(0, cy, -.4); bd.classList.toggle('g', Math.round(ps) % 2 === 1); cam.setViewOffset(W, H, (.5 - R(0)) * W, (.5 - R(1)) * H, W, H);
   /* lumière : la nuit sur l'île, l'heure qui tourne sur la maison */
-  const n = clamp(1 - abs(ps - 2)) * ile.nuit, s = clamp(1 - abs(ps - 2)) * ile.soir, m = clamp(1 - abs(ps - 4) * 1.5); soleil.color.copy(cJour).lerp(cSoir, s * .85).lerp(cNuit, n); soleil.intensity = mix(mix(2.5, 2.1, s), .55, n); scene.environmentIntensity = 1 - n * .78 - s * .25; soleil.position.set(mix(SO.x, SO.x - 4, s), mix(SO.y, 11, s), SO.z); if (m > 0 && astre) { soleil.position.x = mix(soleil.position.x, astre.position.x * 2.6, m); soleil.position.y = mix(soleil.position.y, max(6, astre.position.y * 2.2), m); }
+  const n = clamp(1 - abs(ps - ILE)) * ile.nuit, s = clamp(1 - abs(ps - ILE)) * ile.soir, m = clamp(1 - abs(ps - MAIS) * 1.5); soleil.color.copy(cJour).lerp(cSoir, s * .85).lerp(cNuit, n); soleil.intensity = mix(mix(2.5, 2.1, s), .55, n); scene.environmentIntensity = 1 - n * .78 - s * .25; soleil.position.set(mix(SO.x, SO.x - 4, s), mix(SO.y, 11, s), SO.z); if (m > 0 && astre) { soleil.position.x = mix(soleil.position.x, astre.position.x * 2.6, m); soleil.position.y = mix(soleil.position.y, max(6, astre.position.y * 2.2), m); }
 }
 document.documentElement.classList.remove('flat'); size(); new ResizeObserver(size).observe(document.body); addEventListener('resize', size); document.fonts?.ready.then(size);
 if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
