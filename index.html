@@ -145,17 +145,18 @@ dialog[open]{display:flex;flex-direction:column}dialog div{display:flex;justify-
 .choix{display:none}
 .formules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--i);border-radius:10px;overflow:hidden;background:#fff}
 .formules article{padding:20px 18px;display:flex;flex-direction:column;gap:10px}.formules article+article{border-left:2px solid var(--i)}.formules #o-suivi{background:var(--i);color:#fff}
-.formules h3{font:800 20px/1.1 Anybody,"Arial Black",sans-serif;font-stretch:112%;margin:0}.formules p{margin:0;font-size:16px}.formules ul{margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.4;display:grid;gap:6px}.formules strong{margin-top:auto;padding-top:6px}
+.formules h3{font:800 20px/1.1 Anybody,"Arial Black",sans-serif;font-stretch:112%;margin:0}.formules p{margin:0;font-size:16px}.formules ul{margin:0;padding:0 0 0 18px;font-size:15px;line-height:1.4;display:grid;gap:6px}.formules .prix{margin-top:auto;padding-top:6px;font-size:14px;line-height:1.35}.prix b{display:block;font:800 21px/1.25 Anybody,"Arial Black",sans-serif}.prix small{font:500 14px "Instrument Sans",sans-serif}
 .formules .btn{min-height:44px;padding:10px 14px;font-size:15px;justify-content:center}#o-suivi .btn{background:#fff;color:#15172b}
-@media(max-width:899px){.large .txt{width:100%}.choix{display:flex;margin-bottom:10px}.choix label{flex:1}.choix span{justify-content:center;padding:8px 6px}.formules{grid-template-columns:minmax(0,1fr)}.formules article{display:none;padding:14px 16px;gap:8px}.formules article+article{border-left:0}.formules article.vu{display:flex}}
+@media(min-width:900px) and (max-width:1240px){.large h2{font-size:30px;margin-bottom:12px}.formules article{padding:16px 13px}.formules p{font-size:15px}.formules ul{font-size:14px}.prix b{font-size:18px!important}.prix small{font-size:12px}.formules .btn{padding:10px 6px;font-size:14px;white-space:nowrap}}
+@media(max-width:899px){.large h2{font-size:25px}.formules p:not(.prix){font-size:15px}.formules ul{gap:3px}.large .txt{width:100%}.choix{display:flex;margin-bottom:10px}.choix label{flex:1}.choix span{justify-content:center;padding:8px 6px}.formules{grid-template-columns:minmax(0,1fr)}.formules article{display:none;padding:14px 16px;gap:8px}.formules article+article{border-left:0}.formules article.vu{display:flex}}
 </style>
 <section id="offres" class="large r" style="--b:#fff0ee;--i:#15172b"><div class="pin"><div class="txt">
 <h2>Trois formules, un seul interlocuteur</h2>
 <div class="opts choix" role="group" aria-label="Choisir une formule"><label><input type="radio" name="formule" id="fo-vitrine" value="vitrine" checked><span>Vitrine</span></label><label><input type="radio" name="formule" id="fo-boutique" value="boutique"><span>Boutique</span></label><label><input type="radio" name="formule" id="fo-suivi" value="suivi"><span>Suivi</span></label></div>
 <div class="formules">
-<article id="o-vitrine" class="vu"><h3>Site vitrine</h3><p>Pour présenter votre activité et recevoir des demandes.</p><ul><li>Accueil, services, contact</li><li>Textes et photos mis en valeur</li><li>Parfait sur téléphone</li><li>Boutons appel, e-mail ou WhatsApp</li></ul><strong>Sur devis</strong><a class="btn" data-type="t-vitrine" href="#contact">Demander un devis</a></article>
-<article id="o-boutique"><h3>Boutique</h3><p>Pour montrer vos produits et prendre des commandes.</p><ul><li>Tout le site vitrine</li><li>Catalogue par catégories</li><li>Fiches avec photos et prix</li><li>Commande en ligne ou par WhatsApp</li></ul><strong>Sur devis</strong><a class="btn" data-type="t-boutique" href="#contact">Demander un devis</a></article>
-<article id="o-suivi"><h3>Suivi mensuel</h3><p>Pour que votre site reste à jour sans y penser.</p><ul><li>Mises à jour et corrections</li><li>Vos nouveautés mises en ligne</li><li>Hébergement surveillé</li><li>Des modifications incluses chaque mois</li></ul><strong>Abonnement, sur devis</strong><a class="btn" data-type="t-suivi" href="#contact">Demander un devis</a></article>
+<article id="o-vitrine" class="vu"><h3>Site vitrine</h3><p>Pour présenter votre activité et recevoir des demandes.</p><ul><li>Accueil, services, contact</li><li>Textes et photos mis en valeur</li><li>Parfait sur téléphone</li><li>Boutons appel, e-mail ou WhatsApp</li></ul><p class="prix">À partir de<b>400&nbsp;000&nbsp;FCFA</b>environ 610&nbsp;€</p><a class="btn" data-type="t-vitrine" href="#contact">Demander un devis</a></article>
+<article id="o-boutique"><h3>Boutique</h3><p>Pour montrer vos produits et prendre des commandes.</p><ul><li>Tout le site vitrine</li><li>Catalogue par catégories</li><li>Fiches avec photos et prix</li><li>Commande en ligne ou par WhatsApp</li></ul><p class="prix">À partir de<b>600&nbsp;000&nbsp;FCFA</b>environ 915&nbsp;€</p><a class="btn" data-type="t-boutique" href="#contact">Demander un devis</a></article>
+<article id="o-suivi"><h3>Suivi mensuel</h3><p>Pour que votre site reste à jour sans y penser.</p><ul><li>Mises à jour et corrections</li><li>Vos nouveautés mises en ligne</li><li>Hébergement surveillé</li><li>5 modifications incluses par mois</li></ul><p class="prix">À partir de<b>30&nbsp;000&nbsp;FCFA<small>&nbsp;/ mois</small></b>environ 46&nbsp;€ par mois</p><a class="btn" data-type="t-suivi" href="#contact">Demander un devis</a></article>
 </div></div></div></section>
 
 <section id="services" style="--b:#eefaf0;--i:#15172b"><div class="pin"><div class="txt">
@@ -182,10 +183,10 @@ details{border-top:2px solid var(--i)}details:last-of-type{border-bottom:2px sol
 </style>
 <section id="faq" style="--b:#fffbe8;--i:#15172b"><div class="pin"><div class="txt">
 <h2>Les questions qu’on nous pose</h2>
-<details name="q" open><summary>Combien ça coûte ?</summary><p>Cela dépend du nombre de pages et des fonctions. Vous recevez un devis clair avant de vous engager.</p></details>
+<details name="q" open><summary>Combien ça coûte ?</summary><p>Un site vitrine commence à 400&nbsp;000&nbsp;FCFA, une boutique à 600&nbsp;000. Le prix final dépend des pages et des fonctions, et le devis le fixe avant tout engagement.</p></details>
 <details name="q"><summary>Combien de temps faut-il ?</summary><p>Un site vitrine va plus vite qu’une boutique. La date est fixée au départ, une fois vos textes et vos photos réunis.</p></details>
 <details name="q"><summary>Qui fait quoi ?</summary><p>Vous connaissez votre métier : vous donnez les infos et vous validez. Nous faisons tout le reste.</p></details>
-<details name="q"><summary>Et si je veux changer quelque chose ?</summary><p>Avec le suivi mensuel, un message suffit. Sans abonnement, nous faisons la modification à la demande.</p></details>
+<details name="q"><summary>Et si je veux changer quelque chose ?</summary><p>Avec le suivi mensuel, un message suffit : cinq modifications par mois sont comprises. Sans abonnement, nous faisons la modification à la demande.</p></details>
 <details name="q"><summary>J’ai déjà un site, est-ce possible ?</summary><p>Oui. Nous pouvons le refaire, ou partir de ce qui marche déjà.</p></details>
 <a class="btn" href="#contact">Parlons de votre projet</a>
 </div></div></section>
@@ -554,7 +555,7 @@ const eclats = stations.map(S => { const L = [], bx = new T.Box3(), c = new T.Ve
   return L; });
 const range = i => { for (const e of eclats[i]) if (e.a) { e.o.position.addScaledVector(e.v, -e.a); e.o.rotation.x -= e.r[0] * e.a; e.o.rotation.z -= e.r[1] * e.a; e.a = 0; } };
 const ecarte = (i, D) => { if (D <= .001) return; for (const e of eclats[i]) { const a = smooth(D * 1.55 - (1 - e.tot) * .55); if (!a) continue; e.a = a; e.o.position.addScaledVector(e.v, a); e.o.rotation.x += e.r[0] * a; e.o.rotation.z += e.r[1] * a; } };
-let ouvert = 0, dm = 0; const bd = $('#demonter'); bd.hidden = false; const bascule = v => { ouvert = v; bd.setAttribute('aria-pressed', !!v); bd.textContent = (v ? 'Remonter' : 'Démonter') + (small ? '' : ' la maquette'); }; bascule(0); bd.onclick = () => bascule(ouvert ? 0 : 1);
+let ouvert = 0, dm = 0; const bd = $('#demonter'); bd.hidden = false; const bascule = v => { ouvert = v; bd.setAttribute('aria-pressed', !!v); bd.textContent = (v ? 'Remonter' : 'Démonter') + (innerWidth < 1240 ? '' : ' la maquette'); }; bascule(0); bd.onclick = () => bascule(ouvert ? 0 : 1);
 
 /* ---------- Pilotage par le défilement ---------- */
 const secs = [...document.querySelectorAll('section')], txt = secs.map(s => s.querySelector('.txt')), css = secs.map(s => ['--b', '--i'].map(k => s.style.getPropertyValue(k).match(/\w\w/g).map(h => parseInt(h, 16))));
