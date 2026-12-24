@@ -17,6 +17,7 @@ footer{padding-block:26px;font-size:15px;background:var(--ink);color:#fff}
 <div class="now"><div class="g"><div class="obj" id="obj"></div><div><h1 id="n"></h1><p id="d"></p><div class="bars" id="bars" aria-hidden="true"></div><button class="pl" id="play">Écouter un extrait</button></div></div></div>
 <div class="w" id="bac" style="padding-top:56px"><h2>Fouillez dans le bac</h2></div><div class="w cat" id="cat"></div>
 <footer class="w">Site fictif, créé par Lucas Hanin pour montrer ce qu’un label pourrait avoir. Artistes inventés, sons joués par votre navigateur.</footer>
+<script src="../langue.js"></script>
 <script>{
 const $=i=>document.getElementById(i),R=n=>[...Array(n).keys()];
 const D=[['Zeste','Olga Prune','#ff5d7a','#ffd9df','#ffd23b',112,[0,3,7,10,7,3,12,7],p=>R(5).map(i=>`<circle cx="50" cy="50" r="${44-i*9}" fill="${i%2?p[3]:i%4?p[4]:p[2]}"/>`).join('')],

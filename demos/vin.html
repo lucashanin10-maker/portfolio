@@ -28,6 +28,7 @@ footer{padding-block:28px;font-size:15px}
 <div class="wrap three"><div><b>À table</b><p id="t1"></p></div><div><b>En bouche</b><p id="t2"></p></div><div><b>La caisse de six</b><p id="t3"></p></div></div>
 <div class="wrap visit" id="visite"><div class="g"><div><h2>Venez goûter sur place</h2><p>Une heure dans les vignes, puis trois verres au caveau. Dès qu’un jour vous va, c’est réservé.</p></div><div><div class="days" id="days"></div><button class="go" id="ok">Réserver cette visite</button><p id="r" role="status" style="min-height:1.6em"></p></div></div></div>
 <footer class="wrap">Site fictif, créé par Lucas Hanin pour montrer ce qu’un domaine viticole pourrait avoir. Vins, prix et horaires sont inventés.</footer>
+<script src="../langue.js"></script>
 <script>{
 const $=i=>document.getElementById(i);
 $('rows').innerHTML=[-900,-640,-420,-230,-70,80,240,430,650,910].map(x=>{const X=600+x*1.5,m=600+x*.28;return `<path d="M${m} 488L${X} 720" stroke="#5f9b6c" stroke-width="26" stroke-dasharray="1 30"/><path d="M${m} 484L${X} 712" stroke="#86bf86" stroke-width="15" stroke-dasharray="1 30"/>`}).join('');

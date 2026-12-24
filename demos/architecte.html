@@ -26,6 +26,7 @@ header,.w{padding-inline:max(5vw,18px)}header{display:flex;justify-content:space
 <div><svg viewBox="0 0 300 200"><path d="M0 150L300 70V200H0Z" fill="#a8c9dd"/><path d="M40 126L250 70v40L40 166z" fill="#fff"/><path d="M40 118L250 62v9L40 127z" fill="#4d8a62"/><path d="M60 136l70-19v20l-70 19zM150 111l70-19v20l-70 19z" fill="#ffd23b"/></svg><b>La maison enfouie</b><p>Un toit planté, fraîche tout l’été.</p></div></div>
 <div class="end w" id="suite"><h2>Parlez-nous de votre terrain</h2><p>Une adresse et une photo suffisent pour un premier échange. On vous répond avec un croquis, pas avec un formulaire.</p></div>
 <footer class="w">Site fictif, créé par Lucas Hanin pour montrer ce qu’un cabinet d’architecture pourrait avoir.</footer>
+<script src="../langue.js"></script>
 <script>{
 const $=i=>document.getElementById(i),K=[[6,'#ffd9c7','#d9c3bd','#e9d6c4','#fff1e6'],[9,'#dff1fb','#b9d8c2','#e8e4d4','#ffffff'],[14,'#c9e9fb','#a5cfb0','#efe9d6','#ffffff'],[18.5,'#ffd3ae','#c5b48f','#ecd2ae','#fff0df'],[21,'#48609c','#3c5877','#59668a','#b9c4e0']];
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),at=(h,k)=>{let i=0;while(i<K.length-2&&h>K[i+1][0])i++;const t=Math.min(1,(h-K[i][0])/(K[i+1][0]-K[i][0])),a=hex(K[i][k]),b=hex(K[i+1][k]);return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*t))})`};
