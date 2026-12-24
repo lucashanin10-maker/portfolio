@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Domaine Passeroche</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--c:#f2738c;--sky:#ffe3e6;--ink:#2c1a22}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.logo{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.06;margin:0}h1{font-size:clamp(38px,5.6vw,72px);text-wrap:balance}h2{font-size:clamp(28px,3.4vw,44px)}
+header,.wrap{padding-inline:max(5vw,18px)}header{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding-block:22px}.logo{font-size:23px}nav{display:flex;gap:26px}nav a{color:inherit;text-decoration:none;font-weight:600}
+button{font:600 16px Figtree,system-ui,sans-serif;min-height:46px;padding:10px 20px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}button[aria-pressed=true],.go{background:var(--ink);color:#fff}
+.hero{position:relative;height:700px;background:var(--sky);transition:background .6s;overflow:hidden}.hero>svg{position:absolute;inset:0;width:100%;height:100%}.hero .t{position:absolute;top:120px;left:max(5vw,18px);width:min(46%,560px)}
+.hero>svg.b{inset:96px 11% auto auto;height:590px;width:auto}.sw{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.w{fill:var(--c);transition:fill .6s}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding-block:72px}.three b{display:block;font:400 26px Marcellus,Georgia,serif;margin-bottom:8px}.three p{margin:0}
+.visit{background:var(--sky);transition:background .6s;padding-block:64px}.visit .g{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:center}.days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}.days button{border-radius:12px;padding:14px 4px}
+footer{padding-block:28px;font-size:15px}
+@media(max-width:700px){nav{display:none}.hero .t{width:auto;right:18px;top:92px}.hero>svg.b{inset:auto 6% -14px auto;height:330px}.three,.visit .g{grid-template-columns:minmax(0,1fr)}.days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="logo">Domaine Passeroche</div><nav><a href="#vins">Nos vins</a><a href="#visite">Visiter</a></nav></header>
+<div class="hero"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="640" cy="300" r="74" fill="#fff"/><path d="M0 420Q180 330 380 400T760 380T1200 350V700H0Z" fill="#cfe3d4"/><path d="M0 470Q260 400 560 455T1200 430V700H0Z" fill="#a5cdae"/>
+<g transform="translate(560 398)"><path d="M0 24h84v38H0z" fill="#fff"/><path d="M-6 26L42 4l48 22z" fill="#e58a63"/><path d="M56 34h14v28H56zM14 36h14v12H14z" fill="#7a9c86"/><path d="M-18 62q-10-50 0-78 10 28 0 78M104 62q-9-42 0-66 9 24 0 66" fill="#4d8a62"/></g>
+<path d="M0 500Q500 455 1200 480V700H0Z" fill="#f1dcb8"/><g id="rows" fill="none" stroke-linecap="round"></g></svg>
+<svg class="b" viewBox="0 0 170 600" role="img" aria-label="Bouteille de la cuvée choisie"><ellipse cx="85" cy="590" rx="80" ry="9" fill="#2c1a22" opacity=".16"/>
+<path id="bt" d="M62 20h46v150c0 46 46 52 46 116v284q0 18-18 18H34q-18 0-18-18V286c0-64 46-70 46-116z" fill="#fff" opacity=".55"/><path class="w" d="M66 118h38v54c0 48 46 56 46 114v282q0 16-16 16H36q-16 0-16-16V286c0-58 46-66 46-114z"/>
+<path d="M34 290c0-46 38-58 42-100v-60h-6v44c0 46-44 58-44 112v270q0 12 8 14z" fill="#fff" opacity=".45"/><path d="M60 14h50v78H60z" class="w"/><path d="M60 14h12v78H60z" fill="#fff" opacity=".35"/>
+<path d="M20 360h130v150H20z" fill="#fff"/><circle cx="85" cy="404" r="19" class="w"/><path d="M40 440q45-22 90 0" stroke="#2c1a22" fill="none" stroke-width="2"/><text x="85" y="466" text-anchor="middle" font-family="Marcellus,Georgia,serif" font-size="17" fill="#2c1a22">Passeroche</text><text id="lb" x="85" y="490" text-anchor="middle" font-family="Figtree,sans-serif" font-size="13" fill="#2c1a22">Rosé 2025</text></svg>
+<div class="t" id="vins"><h1 id="n">Le rosé du premier matin</h1><p id="d" style="max-width:38ch"></p><div class="sw" id="sw"></div></div></div>
+<div class="wrap three"><div><b>À table</b><p id="t1"></p></div><div><b>En bouche</b><p id="t2"></p></div><div><b>La caisse de six</b><p id="t3"></p></div></div>
+<div class="wrap visit" id="visite"><div class="g"><div><h2>Venez goûter sur place</h2><p>Une heure dans les vignes, puis trois verres au caveau. Dès qu’un jour vous va, c’est réservé.</p></div><div><div class="days" id="days"></div><button class="go" id="ok">Réserver cette visite</button><p id="r" role="status" style="min-height:1.6em"></p></div></div></div>
+<footer class="wrap">Site fictif, créé par Lucas Hanin pour montrer ce qu’un domaine viticole pourrait avoir. Vins, prix et horaires sont inventés.</footer>
+<script>{
+const $=i=>document.getElementById(i);
+$('rows').innerHTML=[-900,-640,-420,-230,-70,80,240,430,650,910].map(x=>{const X=600+x*1.5,m=600+x*.28;return `<path d="M${m} 488L${X} 720" stroke="#5f9b6c" stroke-width="26" stroke-dasharray="1 30"/><path d="M${m} 484L${X} 712" stroke="#86bf86" stroke-width="15" stroke-dasharray="1 30"/>`}).join('');
+const V=[['Rosé','#f2738c','#ffe3e6','Le rosé du premier matin','Vendangé avant l’aube, pressé dans l’heure. Une robe pâle, un fruit net.','Tomates anciennes, rougets grillés, soirées qui durent.','Pêche blanche, pamplemousse, une pointe de sel.','66 €, livrée chez vous.'],
+['Blanc','#e9c84a','#fff3c9','Le blanc des pierres hautes','Des vignes plantées tout en haut, là où le vent garde la fraîcheur.','Huîtres, chèvre frais, poulet au citron.','Poire, fenouil, une longue finale minérale.','78 €, livrée chez vous.'],
+['Rouge','#a51d3f','#fbe0da','Le rouge des veillées','Douze mois de patience, puis un vin souple qu’on ouvre sans cérémonie.','Agneau de sept heures, aubergines, fromage affiné.','Mûre, garrigue, réglisse.','84 €, livrée chez vous.']];
+const set=k=>{const v=V[k],s=document.documentElement.style;s.setProperty('--c',v[1]);s.setProperty('--sky',v[2]);$('n').textContent=v[3];$('d').textContent=v[4];$('t1').textContent=v[5];$('t2').textContent=v[6];$('t3').textContent=v[7];$('lb').textContent=v[0]+' 2025';[...$('sw').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k))};
+$('sw').innerHTML=V.map(v=>`<button>${v[0]}</button>`).join('');[...$('sw').children].forEach((b,i)=>b.onclick=()=>set(i));set(0);
+let j=0;const D=['Jeudi','Vendredi','Samedi','Dimanche'];$('days').innerHTML=D.map(d=>`<button>${d}</button>`).join('');const B=[...$('days').children],pick=k=>{j=k;B.forEach((b,i)=>b.setAttribute('aria-pressed',i===k))};B.forEach((b,i)=>b.onclick=()=>pick(i));pick(2);
+$('ok').onclick=()=>$('r').textContent=`Démonstration : ici, votre visite de ${D[j].toLowerCase()} serait confirmée.`;
+addEventListener('keydown',e=>e.key==='Escape'&&parent.postMessage('fermer','*'))}</script></body></html>

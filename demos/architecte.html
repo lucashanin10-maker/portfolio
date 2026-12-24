@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Versant Clair architectes</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1d2326}*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Red Hat Display",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(36px,5vw,64px)}h2{font-size:clamp(27px,3vw,40px)}
+header,.w{padding-inline:max(5vw,18px)}header{display:flex;justify-content:space-between;align-items:center;padding-block:22px}header b{font-size:20px}nav{display:flex;gap:26px}nav a{color:inherit;text-decoration:none;font-weight:500}
+.top{display:grid;grid-template-columns:1.5fr 1fr;gap:5vw;align-items:end;padding-block:24px 32px}.top p{margin:0}
+.scene{position:relative}.scene svg{display:block;width:100%;height:480px}.ctl{display:flex;align-items:center;gap:20px;padding-block:18px}.ctl output{font-weight:700;font-size:26px;width:4.2ch;font-variant-numeric:tabular-nums}.ctl input{flex:1;height:44px;accent-color:#ff6a3d}
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-block:28px 64px}.pj svg{width:100%;height:auto;background:#eef4ee;display:block;margin-bottom:12px}.pj div:nth-child(2) svg{background:#fdeee4}.pj div:nth-child(3) svg{background:#e7f1f8}.pj p{margin:0}.pj b{font-size:19px}
+.end{background:#ff6a3d;color:#1d0c04;padding-block:56px}.end p{max-width:52ch;margin:14px 0 0}footer{padding-block:28px;font-size:15px}
+@media(max-width:700px){nav{display:none}.top,.pj{grid-template-columns:minmax(0,1fr)}.scene svg{height:320px}}
+</style></head><body>
+<header><b>Versant Clair</b><nav><a href="#maisons">Maisons</a><a href="#suite">Votre terrain</a></nav></header>
+<div class="w top"><h1>Des maisons dessinées par la lumière</h1><p>Faites glisser l’heure sous l’image : vous voyez où tombe l’ombre avant même que la maison existe.</p></div>
+<div class="scene"><svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Maison dont l’ombre suit l’heure choisie">
+<rect id="sky" width="1200" height="480"/><circle id="sun" r="34"/><path id="hill" d="M0 330Q200 250 460 310T900 280T1200 300V480H0Z"/><path id="gr" d="M0 372H1200V480H0Z"/>
+<path id="sh" opacity=".22" fill="#0c1c2a"/><path id="sh2" opacity=".22" fill="#0c1c2a"/>
+<path d="M240 372q-14-60 0-150 14 90 0 150" fill="#3f7f5d"/><path d="M276 372q-10-50 0-112 10 62 0 112" fill="#569a74"/>
+<rect id="v1" x="420" y="262" width="440" height="110"/><rect id="v2" x="500" y="150" width="300" height="104"/><path d="M400 250h500v14H400zM484 140h340v12H484z" fill="#1d2326"/>
+<g id="win"><path d="M448 284h150v88H448zM618 284h70v88h-70zM526 172h120v62H526zM670 172h36v62h-36zM718 172h56v62h-56z"/></g><path d="M523 284v88M586 172v62" stroke="#1d2326" stroke-width="3"/><rect x="730" y="284" width="48" height="88" fill="#ff6a3d"/>
+<path d="M860 366h200v10H860z" fill="#fff"/><path id="pool" d="M900 390h220l40 34H920z"/><path id="face" d="M800 150v104h-60zM860 262v110h-90z" fill="#0c1c2a" opacity=".07"/></svg>
+<div class="w ctl"><output id="o" for="h">10 h</output><input type="range" id="h" min="6" max="21" step=".1" value="10" aria-label="Heure de la journée"></div></div>
+<div class="w" id="maisons"><h2>Trois façons d’habiter une pente</h2></div>
+<div class="w pj"><div><svg viewBox="0 0 300 200"><path d="M0 170L300 90V200H0Z" fill="#a9cdb2"/><path d="M60 76h130v68L60 154z" fill="#fff"/><path d="M50 66h150v10H50z" fill="#1d2326"/><path d="M76 92h50v44l-50 5z" fill="#8fc4dc"/></svg><b>La maison posée</b><p>Un seul niveau, une terrasse au sud.</p></div>
+<div><svg viewBox="0 0 300 200"><path d="M0 180L300 120V200H0Z" fill="#f0b48e"/><path d="M110 40h70v116l-70 14z" fill="#fff"/><path d="M70 96h40v82l-40 8z" fill="#ffe3d2"/><path d="M104 30h82v10h-82z" fill="#1d2326"/><path d="M124 58h42v26h-42zM124 104h42v26h-42z" fill="#8fc4dc"/></svg><b>La maison tour</b><p>Peu de sol occupé, la vue à chaque étage.</p></div>
+<div><svg viewBox="0 0 300 200"><path d="M0 150L300 70V200H0Z" fill="#a8c9dd"/><path d="M40 126L250 70v40L40 166z" fill="#fff"/><path d="M40 118L250 62v9L40 127z" fill="#4d8a62"/><path d="M60 136l70-19v20l-70 19zM150 111l70-19v20l-70 19z" fill="#ffd23b"/></svg><b>La maison enfouie</b><p>Un toit planté, fraîche tout l’été.</p></div></div>
+<div class="end w" id="suite"><h2>Parlez-nous de votre terrain</h2><p>Une adresse et une photo suffisent pour un premier échange. On vous répond avec un croquis, pas avec un formulaire.</p></div>
+<footer class="w">Site fictif, créé par Lucas Hanin pour montrer ce qu’un cabinet d’architecture pourrait avoir.</footer>
+<script>{
+const $=i=>document.getElementById(i),K=[[6,'#ffd9c7','#d9c3bd','#e9d6c4','#fff1e6'],[9,'#dff1fb','#b9d8c2','#e8e4d4','#ffffff'],[14,'#c9e9fb','#a5cfb0','#efe9d6','#ffffff'],[18.5,'#ffd3ae','#c5b48f','#ecd2ae','#fff0df'],[21,'#48609c','#3c5877','#59668a','#b9c4e0']];
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),at=(h,k)=>{let i=0;while(i<K.length-2&&h>K[i+1][0])i++;const t=Math.min(1,(h-K[i][0])/(K[i+1][0]-K[i][0])),a=hex(K[i][k]),b=hex(K[i+1][k]);return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*t))})`};
+const F=(e,c)=>$(e).setAttribute('fill',c),draw=()=>{const h=+$('h').value,m=Math.round((h%1)*60/10)*10,H=Math.floor(h)+(m===60?1:0);$('o').textContent=H+' h'+(m%60?' '+m:'');
+F('sky',at(h,1));F('hill',at(h,2));F('gr',at(h,3));F('v1',at(h,4));F('v2',at(h,4));F('pool',h>19.5?'#5f8fc9':'#7fd0e6');F('win',h>18.8?'#ffd23b':h<7?'#ffe08a':'#8fc4dc');F('sun',h>17.5||h<8?'#ff9a5c':'#fffbe6');
+const a=(h-6)/15*Math.PI,x=600-Math.cos(a)*520,y=360-Math.sin(a)*310;$('sun').setAttribute('cx',x);$('sun').setAttribute('cy',y);
+const L=Math.max(-330,Math.min(330,Math.cos(a)/Math.max(.22,Math.sin(a))*110)),q=(l,r,k)=>`M${l} 372H${r}L${r+L*k} ${372+46*k}H${l+L*k}Z`;$('sh').setAttribute('d',q(420,860,1));$('sh2').setAttribute('d',q(500,800,1.9));$('face').setAttribute('transform',L<0?'':'translate(1280 0) scale(-1 1)')};
+$('h').oninput=draw;draw();addEventListener('keydown',e=>e.key==='Escape'&&parent.postMessage('fermer','*'))}</script></body></html>
